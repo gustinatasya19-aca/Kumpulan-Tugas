@@ -1,0 +1,357 @@
+
+/* =================================
+   PENGATURAN DASAR
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* =================================
+   HEADER DAN NAVIGASI
+================================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #1e40af;
+    color: white;
+
+    padding: 1.2rem 3rem;
+}
+
+.logo h2 {
+    font-size: 1.5rem;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #facc15;
+}
+
+/* Fokus keyboard pada navigasi */
+.navbar a:focus-visible,
+.detail:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 5px;
+    border-radius: 3px;
+}
+
+/* =================================
+   BAGIAN BERANDA
+================================= */
+
+.hero {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.hero h1 {
+    color: #1e40af;
+    font-size: 2.3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #475569;
+    font-size: 1rem;
+}
+
+/* =================================
+   BAGIAN GALERI
+================================= */
+
+.galeri-section {
+    width: calc(100% - 3rem);
+    max-width: 1200px;
+    margin: 3rem auto;
+}
+
+.judul-section {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.judul-section h2 {
+    color: #1e40af;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Garis aksen menggunakan pseudo-element */
+.judul-section h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #2563eb;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+.judul-section p {
+    color: #64748b;
+}
+
+/* =================================
+   GRID GALERI
+================================= */
+
+.galeri {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+/* =================================
+   KARTU PROYEK
+================================= */
+
+.kartu {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+
+    border: 1px solid #dbeafe;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    animation: masuk 0.7s ease both;
+}
+
+/* Efek hover kartu */
+.kartu:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Mengatur gambar agar tidak gepeng */
+.kartu img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* Efek gambar ketika kartu diarahkan pointer */
+.kartu:hover img {
+    transform: scale(1.05);
+}
+
+/* Isi kartu */
+.isi-kartu {
+    padding: 1.3rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+}
+
+/* Kategori proyek */
+.kategori {
+    display: inline-block;
+
+    background-color: #dbeafe;
+    color: #1e40af;
+
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+
+    font-size: 0.8rem;
+    font-weight: bold;
+
+    margin-bottom: 0.8rem;
+}
+
+/* Judul kartu */
+.isi-kartu h3 {
+    color: #1e40af;
+    font-size: 1.2rem;
+    margin-bottom: 0.7rem;
+}
+
+/* Deskripsi kartu */
+.isi-kartu p {
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+}
+
+/* Tautan detail */
+.detail {
+    display: inline-block;
+    margin-top: auto;
+
+    background-color: #2563eb;
+    color: white;
+
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.detail:hover {
+    background-color: #1e40af;
+    transform: translateX(5px);
+}
+
+/* =================================
+   ANIMASI KARTU
+================================= */
+
+@keyframes masuk {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =================================
+   BAGIAN TENTANG
+================================= */
+
+.tentang {
+    width: calc(100% - 3rem);
+    max-width: 1200px;
+
+    margin: 3rem auto;
+    padding: 2rem;
+
+    background-color: white;
+    border-radius: 10px;
+
+    border-left: 5px solid #2563eb;
+}
+
+.tentang h2 {
+    color: #1e40af;
+    margin-bottom: 1rem;
+}
+
+.tentang p {
+    color: #64748b;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+    background-color: #1e3a8a;
+    color: white;
+
+    text-align: center;
+    padding: 1.5rem;
+}
+
+/* =================================
+   RESPONSIVE TABLET
+   Mulai lebar 640px
+================================= */
+
+@media (min-width: 640px) {
+
+    .galeri {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =================================
+   RESPONSIVE LAPTOP
+   Mulai lebar 1024px
+================================= */
+
+@media (min-width: 1024px) {
+
+    .galeri {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+/* =================================
+   RESPONSIVE HP
+================================= */
+
+@media (max-width: 480px) {
+
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    .hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .galeri-section {
+        width: calc(100% - 2rem);
+    }
+
+    .tentang {
+        width: calc(100% - 2rem);
+        padding: 1.2rem;
+    }
+
+}

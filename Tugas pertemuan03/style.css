@@ -1,0 +1,212 @@
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CONTAINER UTAMA */
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 3rem auto;
+    padding: 1.5rem;
+}
+
+h1 {
+    text-align: center;
+    color: #1e40af;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.subjudul {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 2rem;
+}
+
+/* KARTU PROFIL */
+.kartu-mentor {
+    position: relative;
+    background-color: white;
+    width: 100%;
+    padding: 2rem;
+    border: 2px solid #dbeafe;
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    /* Menjaga isi kartu tetap di dalam batas kartu */
+    overflow: hidden;
+}
+
+/* LABEL MENTOR */
+.label-mentor {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+
+    background-color: #2563eb;
+    color: white;
+
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* FOTO MENTOR */
+.foto-container {
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.foto-mentor {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2563eb;
+    display: block;
+}
+
+/* INFORMASI MENTOR */
+.informasi-mentor {
+    width: 100%;
+    text-align: center;
+}
+
+.informasi-mentor h2 {
+    color: #1e40af;
+    font-size: 1.7rem;
+    margin-bottom: 0.3rem;
+}
+
+.keahlian {
+    color: #2563eb;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+/* SELECTOR DESCENDANT */
+.informasi-mentor h3 {
+    text-align: left;
+    color: #1e40af;
+    margin-bottom: 0.7rem;
+    font-size: 1.2rem;
+}
+
+/* AREA BIO */
+.bio {
+    max-height: 9rem;
+    overflow: auto;
+
+    text-align: justify;
+    padding: 0.8rem;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 0.5rem;
+
+    background-color: #f8fafc;
+    margin-bottom: 1.5rem;
+}
+
+.bio p {
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+/* FLEXBOX UNTUK TAUTAN */
+.tautan-aksi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+/* STYLE TOMBOL */
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.2rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.kontak {
+    background-color: #2563eb;
+    color: white;
+}
+
+.kontak:hover {
+    background-color: #1e40af;
+}
+
+.portofolio {
+    background-color: #16a34a;
+    color: white;
+}
+
+.portofolio:hover {
+    background-color: #15803d;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #1e3a8a;
+    color: white;
+    margin-top: 2rem;
+}
+
+/* RESPONSIVE UNTUK HP */
+@media (max-width: 375px) {
+
+    .container {
+        width: 100%;
+        padding: 0.8rem;
+    }
+
+    .kartu-mentor {
+        padding: 1rem;
+    }
+
+    .label-mentor {
+        top: 0.7rem;
+        right: 0.7rem;
+    }
+
+    .foto-mentor {
+        width: 8rem;
+        height: 8rem;
+    }
+
+    .informasi-mentor h2 {
+        font-size: 1.4rem;
+    }
+
+    .tautan-aksi {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        text-align: center;
+    }
+}

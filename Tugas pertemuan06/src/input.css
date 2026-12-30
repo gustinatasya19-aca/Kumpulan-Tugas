@@ -1,0 +1,24 @@
+
+@import "tailwindcss";
+
+/* Plugin Tailwind Forms */
+@plugin "@tailwindcss/forms";
+
+/* Token warna */
+@theme {
+    --color-primary: #2563eb;
+    --color-secondary: #7c3aed;
+    --color-accent: #f59e0b;
+}
+
+/* Dark mode berdasarkan class */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Pengaturan dasar */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}

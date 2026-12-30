@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Berhasil</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eff6ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 550px;
+            width: 100%;
+            padding: 35px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 12px;
+        }
+
+        .data {
+            background-color: #eff6ff;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+            text-align: left;
+        }
+
+        .tombol {
+            display: inline-block;
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        .tombol:hover {
+            background-color: #1e40af;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Pendaftaran Berhasil!</h1>
+
+        <p>
+            Terima kasih telah mendaftar
+            di Workshop Kampus 2026.
+        </p>
+
+        <p>
+            Data pendaftaran Anda telah berhasil dikirim.
+        </p>
+
+        <div class="data">
+
+            <h3>Data Pendaftaran</h3>
+
+            <p>Nama: <span id="nama">Peserta Dummy</span></p>
+
+            <p>Email: <span id="email">dummy@email.com</span></p>
+
+            <p>Sesi: <span id="sesi">Sesi Pagi</span></p>
+
+            <p>Jenis Peserta: <span id="peserta">Mahasiswa</span></p>
+
+            <p>Asal Kampus: <span id="kampus">Universitas</span></p>
+
+        </div>
+
+        <p>
+            Sampai bertemu di kegiatan workshop!
+        </p>
+
+        <a href="index.html" class="tombol">
+            Kembali ke Halaman Utama
+        </a>
+
+    </div>
+
+    <script>
+        // Mengambil data dari URL menggunakan metode GET
+
+        const params = new URLSearchParams(window.location.search);
+
+        document.getElementById("nama").textContent =
+            params.get("nama") || "Peserta Dummy";
+
+        document.getElementById("email").textContent =
+            params.get("email") || "dummy@email.com";
+
+        document.getElementById("sesi").textContent =
+            params.get("sesi") || "Sesi Pagi";
+
+        document.getElementById("peserta").textContent =
+            params.get("peserta") || "Mahasiswa";
+
+        document.getElementById("kampus").textContent =
+            params.get("kampus") || "Universitas";
+    </script>
+
+</body>
+</html>

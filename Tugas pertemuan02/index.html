@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Workshop Kampus</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #2563eb;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        nav {
+            background-color: #1e40af;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 25px;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #2563eb;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        caption {
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #1e40af;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eff6ff;
+        }
+
+        audio, video {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        video {
+            max-width: 600px;
+            display: block;
+        }
+
+        form {
+            margin-top: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-top: 5px;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 8px;
+        }
+
+        .pilihan label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #1e40af;
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            main {
+                padding: 12px;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            table {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BAGIAN HEADER -->
+    <header>
+        <h1>Workshop Kampus 2026</h1>
+        <p>Belajar Teknologi, Mengembangkan Kreativitas</p>
+    </header>
+
+    <!-- NAVIGASI -->
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#jadwal">Jadwal</a>
+        <a href="#media">Media</a>
+        <a href="#pendaftaran">Pendaftaran</a>
+    </nav>
+
+    <!-- BAGIAN UTAMA -->
+    <main>
+
+        <!-- INFORMASI WORKSHOP -->
+        <section id="beranda">
+            <h2>Informasi Workshop</h2>
+
+            <p>
+                Selamat datang di halaman pendaftaran
+                <strong>Workshop Kampus 2026</strong>.
+                Kegiatan ini diselenggarakan untuk meningkatkan
+                pengetahuan mahasiswa dalam bidang teknologi.
+            </p>
+
+            <p>
+                Workshop ini terbuka bagi mahasiswa yang ingin
+                mempelajari <em>pengembangan website</em>,
+                desain, dan pemrograman dasar.
+            </p>
+        </section>
+
+        <!-- JADWAL WORKSHOP -->
+        <section id="jadwal">
+            <h2>Jadwal Kegiatan Workshop</h2>
+
+            <table>
+                <caption>
+                    Tabel Jadwal Sesi Workshop Kampus 2026
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Waktu</th>
+                        <th>Materi</th>
+                        <th>Pemateri</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>08.00 - 09.00</td>
+                        <td>Pengenalan HTML Dasar</td>
+                        <td>Tasya gustina</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>09.00 - 10.30</td>
+                        <td>Belajar CSS dan Desain Website</td>
+                        <td>Zuni prehatin</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>10.30 - 12.00</td>
+                        <td>Praktik Membuat Website</td>
+                        <td>Julyan fiolla ananda</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- AUDIO DAN VIDEO -->
+        <section id="media">
+            <h2>Media Workshop</h2>
+
+            <h3>Audio Pembukaan</h3>
+
+            <p>
+                Dengarkan audio pembukaan workshop berikut:
+            </p>
+
+            <audio controls>
+                <source src="aseets/audio.mp3" type="audio/mpeg">
+                Browser Anda tidak mendukung audio.
+            </audio>
+
+            <h3 style="margin-top:25px;">Video Workshop</h3>
+
+            <p>
+                Berikut video pengenalan kegiatan workshop:
+            </p>
+
+            <video controls>
+                <source src="aseets/video.mp4" type="video/mp4">
+                Browser Anda tidak mendukung video.
+            </video>
+        </section>
+
+        <!-- FORM PENDAFTARAN -->
+        <section id="pendaftaran">
+            <h2>Formulir Pendaftaran Workshop</h2>
+
+            <p>
+                Silakan isi formulir berikut untuk
+                mendaftarkan diri sebagai peserta workshop.
+            </p>
+
+            <form action="terimakasih.html" method="GET">
+
+                <!-- NAMA -->
+                <label for="nama">Nama Lengkap</label>
+                <input
+                    type="text"
+                    id="nama"
+                    name="nama"
+                    placeholder="Masukkan nama lengkap"
+                    required
+                >
+
+                <!-- EMAIL -->
+                <label for="email">Alamat Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="contoh@email.com"
+                    required
+                >
+
+                <!-- PILIHAN HARI -->
+                <label for="hari">Pilihan Sesi Workshop</label>
+                <select id="hari" name="sesi" required>
+                    <option value="">-- Pilih Sesi --</option>
+                    <option value="Sesi Pagi">Sesi Pagi</option>
+                    <option value="Sesi Siang">Sesi Siang</option>
+                    <option value="Sesi Sore">Sesi Sore</option>
+                </select>
+
+                <!-- JENIS PESERTA -->
+                <label>Jenis Peserta</label>
+
+                <div class="pilihan">
+                    <label>
+                        <input
+                            type="radio"
+                            name="peserta"
+                            value="Mahasiswa"
+                            required
+                        >
+                        Mahasiswa
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="peserta"
+                            value="Umum"
+                        >
+                        Umum
+                    </label>
+                </div>
+
+                <!-- ASAL KAMPUS -->
+                <label for="kampus">Asal Kampus</label>
+                <input
+                    type="text"
+                    id="kampus"
+                    name="kampus"
+                    placeholder="Masukkan asal kampus"
+                    required
+                >
+
+                <!-- PERSETUJUAN -->
+                <div class="pilihan">
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="persetujuan"
+                            value="Setuju"
+                            required
+                        >
+                        Saya menyetujui syarat dan ketentuan
+                        pendaftaran workshop.
+                    </label>
+                </div>
+
+                <!-- TOMBOL SUBMIT -->
+                <button type="submit">
+                    Daftar Sekarang
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Workshop Kampus. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
